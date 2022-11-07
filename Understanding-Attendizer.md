@@ -18,7 +18,7 @@ The client is built with Next.js.
 
 <details>
   <summary><code>index.js</code></summary>
-  Description here
+  This is the home page for the application. There's a small text box that takes in ids of students, and a larger box above that logs recent scan-ins. If invalid information is given, an error will display.
 </details>
 
 <details>
