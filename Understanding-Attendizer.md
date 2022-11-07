@@ -50,3 +50,9 @@ The server is built with Node.js, Express.js, and SQLite3.
   <summary><code>student.js</code></summary>
   This model stores a student instance, which contains the name, OSIS, and UID of the student.
 </details>
+
+### Utils
+<details>
+  <summary><code>interface/addStudent.js</code></summary>
+  Takes in an array of students, and adds each student to the database, assuming they are correctly formatted.
+</details>
