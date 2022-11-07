@@ -4,4 +4,4 @@ This is made on React for node.js. The program is run in pieces, being the clien
 These are run separately from each other, although the client will not run without the server being up.
 
 - [How do I run Attendizer?](https://github.com/StuyPulse/attendizer/wiki/Running-Attendizer)
-- [How does Attendizer Work?]
+- [How do I use Attendizer?](https://github.com/StuyPulse/attendizer/wiki/Using-Attendizer)
