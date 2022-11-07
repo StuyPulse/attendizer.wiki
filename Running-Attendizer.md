@@ -6,7 +6,7 @@ Currently, Attendizer is run in two separate parts. This makes running it less s
 ### Preparing the Environment
 1. Install [Node.js](https://nodejs.org/en/download/) from here. This will also get you npm, although you can use a [Node Version Manager](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) as detailed here.
 
-### Actually Starting the Client and Server
+### Starting the Client and Server
 1. First, open up two terminals in the home directory of Attendizer. This can be done in VSCode or with just normally brought up terminals.
 2. From here, type `cd client` into one terminal, and `cd server` into the other.
 3. Then, in both terminals, type `npm i`.
