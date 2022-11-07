@@ -15,6 +15,9 @@ Presumably, you've followed the instructions in (Running Attendizer)[https://git
 - This is where you can add students or edit their information. This is pertinent as the UID of a student will change each time they get a new ID card from the school.
 - You again will need a password here, but it will be the same password as the main page.
 - Again, the student ID and UID must be the correct lengths.
+- You will also be able to export data from here. This will export in a `.xlsx` format, and will contain two sheets.
+  - One sheet will have every student and the information stored about them.
+  - Another sheet will have every meeting and who attended it.
 
 ### Meetings Page
 - This is where you can delete meetings.
