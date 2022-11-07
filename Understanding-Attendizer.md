@@ -28,3 +28,25 @@ The client is built with Next.js.
 </details>
 
 ## Server
+The server is built with Node.js, Express.js, and SQLite3.
+
+### Models
+<details>
+  <summary><code>attendanceEntry.js</code></summary>
+  This model is used in the many-to-many relation present in this database. The model fields are not used.
+</details>
+
+<details>
+  <summary><code>database.js</code></summary>
+  This file contains the connection and initialization of the database.
+</details>
+
+<details>
+  <summary><code>meeting.js</code></summary>
+  This model stores a meeting instance, which contains the date of the meeting.
+</details>
+
+<details>
+  <summary><code>student.js</code></summary>
+  This model stores a student instance, which contains the name, OSIS, and UID of the student.
+</details>
