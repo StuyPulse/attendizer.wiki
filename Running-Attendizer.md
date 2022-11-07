@@ -12,3 +12,6 @@ Currently, Attendizer is run in two separate parts. This makes running it less s
 3. From here, type `cd client` into one terminal, and `cd server` into the other.
 4. Then, in both terminals, type `npm i`.
 5. From there just type `npm run dev` into both of them, and then both the client and server will be running locally.
+
+**IMPORTANT:**
+Make sure to set a key in the `.env` file (`/server/.env`)! The default is an empty string.
