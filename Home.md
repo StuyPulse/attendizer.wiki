@@ -5,3 +5,5 @@ These are run separately from each other, although the client will not run witho
 
 - [How do I run Attendizer?](https://github.com/StuyPulse/attendizer/wiki/Running-Attendizer)
 - [How do I use Attendizer?](https://github.com/StuyPulse/attendizer/wiki/Using-Attendizer)
+
+For maintaining the server (requests and such), refer to [this readme](https://github.com/StuyPulse/attendizer/tree/main/server#readme).
