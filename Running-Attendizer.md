@@ -12,7 +12,7 @@ You'll need a [Vercel](https://vercel.com) account to create the database and de
 2. Go into the project directory with `cd attendizer`
 3. Install dependencies with `npm install`
 4. Get the database credentials from the database's page in your Vercel account (.env format) and place them in a .env file in the current directory. (the same directory as `package.json`)
-5. Add the following line to your .env file, changing the value if you want to set a custom key (default is none):
+5. Add the following line to your .env file, changing the value if you want to set a custom key:
 ```
 KEY=""
 ```
