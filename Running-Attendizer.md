@@ -1,17 +1,24 @@
 # How do I run Attendizer?
-Currently, Attendizer is run in two separate parts. This makes running it less simple than just typing a few commands into a terminal.
-> Actually, all you have to do is type a few commands into two terminals!
+
+## Prep
+You'll need a [Vercel](https://vercel.com) account to create the database and deploy the application.
 
 ## Running Attendizer Locally
-### Preparing the Environment
+### Prerequisites
 1. Install [Node.js](https://nodejs.org/en/download/) from here. This will also get you npm, although you can use a [Node Version Manager](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) as detailed here.
 
-### Starting the Client and Server
-1. Clone the repository to your computer. (`git clone`)
-2. First, open up two terminals in the home directory of Attendizer. This can be done in VSCode or with just normally brought up terminals.
-3. From here, type `cd client` into one terminal, and `cd server` into the other.
-4. Then, in both terminals, type `npm i`.
-5. From there just type `npm run dev` into both of them, and then both the client and server will be running locally.
+### Project Setup
+1. Clone the repository to your computer (`git clone`)
+2. Go into the project directory with `cd attendizer`
+3. Install dependencies with `npm install`
+4. Get the database credentials from the database's page in your Vercel account (.env format) and place them in a .env file in the current directory. (the same directory as `package.json`)
+5. Add the following line to your .env file, changing the value if you want to set a custom key (default is none):
+```
+KEY=""
+```
+6. Generate the Prisma client (which lets us access the database) with `npx prisma generate`
+7. Start the project with `npm run dev`
 
-**IMPORTANT:**
-Make sure to set a key in the `.env` file (`/server/.env`)! The default is an empty string.
+## Deploying to Vercel
+1. Run `npx vercel` in the project's root directory, and follow the steps it provides.
+2. If you want to deploy to production, pass the `--prod` flag to the previous command. This can also be done on Vercel's website.
