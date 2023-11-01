@@ -16,7 +16,7 @@ You'll need a [Vercel](https://vercel.com) account to create the database and de
 ```
 KEY=""
 ```
-6. Generate the Prisma client (which lets us access the database) with `npx prisma generate`
+6. Generate the Prisma client (which lets us access the database) with `npx prisma generate` (and only the database is new, `npx prisma db push` too)
 7. Start the project with `npm run dev`
 
 ## Deploying to Vercel
