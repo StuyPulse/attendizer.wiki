@@ -5,7 +5,7 @@ You'll need a [Vercel](https://vercel.com) account to create the database and de
 
 ## Running Attendizer Locally
 ### Prerequisites
-1. Install [Node.js](https://nodejs.org/en/download/) from here. This will also get you npm, although you can use a Node version manager as detailed [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
+1. Install [Node.js](https://nodejs.org/en/download/) from here. This will also get you npm, although you can use a [Node Version Manager](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) as detailed here.
 
 ### Project Setup
 1. Clone the repository to your computer (`git clone`)
